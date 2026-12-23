@@ -1,6 +1,12 @@
 # Hi, I'm Shlok Parihar 👋
 
-Welcome to my GitHub profile! I'm a passionate software developer with a love for building applications and sharing knowledge. Below, you can learn more about my skills, projects, and how to get in touch with me.
+I'm an Associate Fullstack Developer, and I enjoy building practical applications and exploring ideas through code.
+
+I've worked on projects ranging from interactive dashboards and volunteer management systems to Kanban boards and data-driven applications. Most of my work revolves around React, JavaScript, Redux, Material UI and Ant Design, with a focus on building responsive interfaces and making complex workflows easier to use.
+
+I'm also interested in experimenting with new technologies, exploring AI-powered applications and understanding how thoughtful system design and engineering can solve real-world problems and help build a better and sustainable future.
+
+You'll find a mix of projects, experiments and things I've built while learning along the way.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/parihar-shlok-linkdein/" target="_blank">
