@@ -19,18 +19,38 @@ You'll find a mix of projects, experiments and things I've built while learning 
   </a>
 </p>
 
-## 🚀 Skills
+Skills & Technologies
 
-### Tools and Platforms
-![Git](https://img.shields.io/badge/-Git-333?style=flat&logo=git)
-![Android Studio](https://img.shields.io/badge/-AndroidStudio-333?style=flat&logo=androidstudio)
-![GitHub](https://img.shields.io/badge/-GitHub-333?style=flat&logo=github)
-![Adobe Photoshop](https://img.shields.io/badge/-Adobe%20Photoshop-333?style=flat&logo=adobephotoshop)
-![Adobe After Effects](https://img.shields.io/badge/-Adobe%20After%20Effects-333?style=flat&logo=adobeaftereffects)
-![Adobe Premiere Pro](https://img.shields.io/badge/-Adobe%20Premiere%20Pro-333?style=flat&logo=adobepremierepro)
-![Overleaf](https://img.shields.io/badge/-Overleaf-333?style=flat&logo=overleaf)
-![LaTeX](https://img.shields.io/badge/-LaTeX-333?style=flat&logo=latex)
+Languages
 
+"JavaScript" (https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
+"Python" (https://img.shields.io/badge/-Python-333?style=flat&logo=python)
+"HTML5" (https://img.shields.io/badge/-HTML5-333?style=flat&logo=html5)
+"CSS3" (https://img.shields.io/badge/-CSS3-333?style=flat&logo=css3)
+
+Frontend Development
+
+"React" (https://img.shields.io/badge/-React-333?style=flat&logo=react)
+"Redux Toolkit" (https://img.shields.io/badge/-Redux-333?style=flat&logo=redux)
+"Material UI" (https://img.shields.io/badge/-MaterialUI-333?style=flat&logo=mui)
+"Ant Design" (https://img.shields.io/badge/-AntDesign-333?style=flat&logo=antdesign)
+"Tailwind CSS" (https://img.shields.io/badge/-TailwindCSS-333?style=flat&logo=tailwindcss)
+
+Backend & Database
+
+"Node.js" (https://img.shields.io/badge/-Node.js-333?style=flat&logo=nodedotjs)
+"Express.js" (https://img.shields.io/badge/-Express.js-333?style=flat&logo=express)
+"MongoDB" (https://img.shields.io/badge/-MongoDB-333?style=flat&logo=mongodb)
+"REST API" (https://img.shields.io/badge/-REST%20APIs-333?style=flat&logo=postman)
+
+Tools & Platforms
+
+"Git" (https://img.shields.io/badge/-Git-333?style=flat&logo=git)
+"GitHub" (https://img.shields.io/badge/-GitHub-333?style=flat&logo=github)
+"VS Code" (https://img.shields.io/badge/-VS%20Code-333?style=flat&logo=visualstudiocode)
+"Postman" (https://img.shields.io/badge/-Postman-333?style=flat&logo=postman)
+"Vercel" (https://img.shields.io/badge/-Vercel-333?style=flat&logo=vercel)
+"AWS S3" (https://img.shields.io/badge/-AWS%20S3-333?style=flat&logo=amazons3)
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
