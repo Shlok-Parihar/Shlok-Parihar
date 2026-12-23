@@ -19,38 +19,32 @@ You'll find a mix of projects, experiments and things I've built while learning 
   </a>
 </p>
 
-Skills & Technologies
+## My Skills & TechStack
 
-Languages
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-333?style=flat&logo=javascript)
+![Python](https://img.shields.io/badge/Python-333?style=flat&logo=python)
+![HTML5](https://img.shields.io/badge/HTML5-333?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-333?style=flat&logo=css3)
 
-"JavaScript" (https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
-"Python" (https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-"HTML5" (https://img.shields.io/badge/-HTML5-333?style=flat&logo=html5)
-"CSS3" (https://img.shields.io/badge/-CSS3-333?style=flat&logo=css3)
+### Frontend Development
+![React](https://img.shields.io/badge/React-333?style=flat&logo=react)
+![Redux](https://img.shields.io/badge/Redux-333?style=flat&logo=redux)
+![Material UI](https://img.shields.io/badge/Material_UI-333?style=flat&logo=mui)
+![Ant Design](https://img.shields.io/badge/Ant_Design-333?style=flat&logo=antdesign)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-333?style=flat&logo=tailwindcss)
 
-Frontend Development
+### Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-333?style=flat&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-333?style=flat&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-333?style=flat&logo=mongodb)
 
-"React" (https://img.shields.io/badge/-React-333?style=flat&logo=react)
-"Redux Toolkit" (https://img.shields.io/badge/-Redux-333?style=flat&logo=redux)
-"Material UI" (https://img.shields.io/badge/-MaterialUI-333?style=flat&logo=mui)
-"Ant Design" (https://img.shields.io/badge/-AntDesign-333?style=flat&logo=antdesign)
-"Tailwind CSS" (https://img.shields.io/badge/-TailwindCSS-333?style=flat&logo=tailwindcss)
-
-Backend & Database
-
-"Node.js" (https://img.shields.io/badge/-Node.js-333?style=flat&logo=nodedotjs)
-"Express.js" (https://img.shields.io/badge/-Express.js-333?style=flat&logo=express)
-"MongoDB" (https://img.shields.io/badge/-MongoDB-333?style=flat&logo=mongodb)
-"REST API" (https://img.shields.io/badge/-REST%20APIs-333?style=flat&logo=postman)
-
-Tools & Platforms
-
-"Git" (https://img.shields.io/badge/-Git-333?style=flat&logo=git)
-"GitHub" (https://img.shields.io/badge/-GitHub-333?style=flat&logo=github)
-"VS Code" (https://img.shields.io/badge/-VS%20Code-333?style=flat&logo=visualstudiocode)
-"Postman" (https://img.shields.io/badge/-Postman-333?style=flat&logo=postman)
-"Vercel" (https://img.shields.io/badge/-Vercel-333?style=flat&logo=vercel)
-"AWS S3" (https://img.shields.io/badge/-AWS%20S3-333?style=flat&logo=amazons3)
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-333?style=flat&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-333?style=flat&logo=github)
+![VS_Code](https://img.shields.io/badge/VS_Code-333?style=flat&logo=visualstudiocode)
+![Postman](https://img.shields.io/badge/Postman-333?style=flat&logo=postman)
+![Vercel](https://img.shields.io/badge/Vercel-333?style=flat&logo=vercel)
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
