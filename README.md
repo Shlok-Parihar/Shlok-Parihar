@@ -47,14 +47,11 @@ You'll find a mix of projects, experiments and things I've built while learning 
 ![Vercel](https://img.shields.io/badge/Vercel-333?style=flat&logo=vercel)
 
 ### Programming Languages
-![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
+![TypeScript](https://img.shields.io/badge/-TypeScript-333?style=flat&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
-![Java](https://img.shields.io/badge/-Java-333?style=flat&logo=java)
+![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
 ![HTML](https://img.shields.io/badge/-HTML-333?style=flat&logo=html5)
 ![CSS](https://img.shields.io/badge/-CSS-333?style=flat&logo=css3)
-![PHP](https://img.shields.io/badge/-PHP-333?style=flat&logo=php)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-333?style=flat&logo=bootstrap)
-![C++](https://img.shields.io/badge/-C++-333?style=flat&logo=c%2B%2B)
 
 
 
